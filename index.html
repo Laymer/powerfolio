@@ -278,6 +278,21 @@
             <div class="timeline-marker"></div>
             <div class="timeline-content">
               <div class="timeline-meta">
+                <span class="timeline-date">November 2026–present</span>
+              </div>
+              <h3>Software Engineer &amp; Maintainer</h3>
+              <p class="timeline-company">Olympus Mytikas community web app</p>
+              <ul class="timeline-list">
+                <li>Built the guild’s <a href="#mytikas">recruitment application</a> from scratch so applicants could apply online and officers could review each application through to membership.</li>
+                <li>Expanded the app to help members find one another and plan raids across time zones. I maintain the service, test changes and check the deployed features in production.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
                 <span class="timeline-date">October 2026–present</span>
                 <span class="timeline-location">Belgium</span>
               </div>
@@ -285,7 +300,7 @@
               <p class="timeline-company">Active career break</p>
               <ul class="timeline-list">
                 <li>Developing <a href="#purpuragenda">purpuragenda</a>, an online booking app with Java, Spring Boot, PostgreSQL, Docker and Angular with TypeScript.</li>
-                <li>Developing <a href="#projects">Navzeroth</a>, an open-source Rust desktop application, with local data handling and automated verification.</li>
+                <li>Developing <a href="#navzeroth">Navzeroth</a>, an open-source Rust desktop application, with local data handling and automated verification.</li>
                 <li>Building practical experience with Rust, agentic coding and prompt engineering while pursuing software engineering opportunities with a security dimension.</li>
               </ul>
             </div>
@@ -386,7 +401,38 @@
             <li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>Angular</li><li>TypeScript</li>
           </ul>
         </article>
-        <article class="project-card">
+        <article id="mytikas" class="project-card">
+          <div class="project-heading">
+            <div>
+              <p class="eyebrow">Public community project · In production</p>
+              <h3>Olympus Mytikas</h3>
+              <p class="project-subtitle">A recruitment and raid-planning app for a World of Warcraft guild</p>
+            </div>
+          </div>
+          <p>I started Mytikas so the guild could manage recruitment in one place. I built the application
+            and officer review workflow with TypeScript, Express and PostgreSQL, then added tools for members
+            to use after they joined.</p>
+          <div class="project-grid">
+            <div>
+              <h4>A directory linked to the game</h4>
+              <p>I connected the public directory to Blizzard’s guild roster so visitors can look up a character’s
+                class, level and official profile. At launch I verified 116 distinct character links across five pages.
+                <a href="https://github.com/Mytikas-Monster/mytikas/pull/29">Directory release and verification</a></p>
+            </div>
+            <div>
+              <h4>Finding a time to raid</h4>
+              <p>Members enter their weekly availability in local time. I built a planner that finds two-hour windows
+                when the same players are free for 10-, 20- or 40-player raids. For the rollout I tested across
+                Chromium, Firefox and WebKit and verified that both database backups could be restored.
+                <a href="https://github.com/Mytikas-Monster/mytikas/pull/31">Raid planner release and verification</a></p>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="btn btn-primary" href="https://app.mytikas.monster/" target="_blank" rel="noopener">Visit the live app ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Mytikas-Monster/mytikas" target="_blank" rel="noopener">Explore the source ↗</a>
+          </div>
+        </article>
+        <article id="navzeroth" class="project-card">
           <div class="project-heading">
             <div>
               <p class="eyebrow">Open-source · Independent project</p>
