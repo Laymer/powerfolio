@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.ikopest.me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ikopest.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ikopest.me/fr/"/>
+  </url>
+  <url>
+    <loc>https://www.ikopest.me/fr/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ikopest.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ikopest.me/fr/"/>
+  </url>
+</urlset>
