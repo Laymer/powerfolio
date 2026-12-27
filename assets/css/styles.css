@@ -1190,6 +1190,28 @@ a:focus-visible, button:focus-visible {
 .project-grid h4 { font-size: 17px; margin-bottom: 10px; }
 .project-grid p { color: var(--text-muted); margin: 0; }
 .project-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.project-heading .project-links { align-self: flex-start; }
+.project-demo { margin: 24px 0 16px; }
+.project-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0a0b14;
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 0 1px var(--border-strong), var(--shadow-sm);
+}
+.project-demo summary {
+  width: fit-content;
+  padding: 12px 0;
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+.project-demo summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.project-demo :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.project-demo p { max-width: 72ch; color: var(--text-muted); }
 .security-statement { font-size: clamp(20px, 3vw, 28px); font-weight: 600; max-width: 880px; line-height: 1.45; }
 .security-card p:last-child { color: var(--text-muted); margin-bottom: 0; max-width: 840px; }
 .btn-primary { background: linear-gradient(135deg, #6042d8, #21557c); }
@@ -1220,7 +1242,7 @@ a:focus-visible, button:focus-visible {
   body { font-size: 10pt; }
   .hero { min-height: 0; padding: 0 0 18px; }
   .hero-inner, .about-grid, .two-col { display: block; }
-  .hero-portrait, .video-embed, .skip-link, .project-links { display: none; }
+  .hero-portrait, .video-embed, .project-demo, .skip-link, .project-links { display: none; }
   .hero-title { font-size: 30pt; line-height: 1.1; margin-bottom: 12px; }
   .hero-title .line { display: inline; }
   .hero-subtitle { font-size: 15pt; }
