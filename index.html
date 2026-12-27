@@ -386,6 +386,48 @@
           <span class="section-number">04</span>
           <h2 class="section-title">Projects</h2>
         </div>
+        <article id="koowayy" class="project-card">
+          <div class="project-heading">
+            <div>
+              <p class="eyebrow">Independent project · Work in progress</p>
+              <h3>Koowayy</h3>
+              <p class="project-subtitle">A 3D simulation of a nuclear power station and the city it supplies</p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://github.com/Laymer/koowayy" target="_blank" rel="noopener">Koowayy on GitHub ↗</a>
+            </div>
+          </div>
+          <p>I’m building Koowayy to explore a power network at two scales. You can follow electricity
+            from Mátra’s ten generating units to Harbor City, then zoom in to inspect a single bolt.
+            In this 30-second walkthrough, a simulated heatwave tests whether the plant can meet demand.</p>
+          <figure class="project-demo">
+            <video controls playsinline preload="none" width="1920" height="1080"
+                   aria-label="Koowayy walkthrough of Mátra and Harbor City, 30 seconds, silent"
+                   poster="assets/koowayy/facility.jpg">
+              <source src="assets/koowayy/facility.mp4" type="video/mp4" />
+              <source src="assets/koowayy/facility.webm" type="video/webm" />
+              <track kind="captions" src="assets/koowayy/facility.vtt" srclang="en" label="English" />
+              <a href="assets/koowayy/facility.mp4">Download the Koowayy walkthrough (MP4)</a>
+            </video>
+            <figcaption>
+              <details>
+                <summary>Video transcript</summary>
+                <p>Angular 22 and TypeScript 6 bring Mátra and Harbor City into one 3D view.
+                  Three.js and WebGL 2 render the station’s ten generating units as they power up.
+                  The camera follows the grid to a data centre. The viewer streams nearby parts
+                  and reuses geometry through instancing.</p>
+                <p>Across the river, Harbor City comes into view. Java 27 and Spring Boot 4 serve
+                  the scene from PostgreSQL 19. A simulated heatwave and increased electrification
+                  raise demand from 7.05 to 13.42 GW. Enabling automatic reserve closes the shortfall.
+                  The camera pulls back to show the network, which contains 258,906 modeled parts.</p>
+              </details>
+            </figcaption>
+          </figure>
+          <ul class="tag-list" aria-label="Koowayy technology stack">
+            <li>Angular 22</li><li>TypeScript 6</li><li>Three.js</li><li>WebGL 2</li>
+            <li>Java 27</li><li>Spring Boot 4</li><li>PostgreSQL 19</li><li>Docker</li><li>Playwright</li>
+          </ul>
+        </article>
         <article id="mytikas" class="project-card">
           <div class="project-heading">
             <div>
