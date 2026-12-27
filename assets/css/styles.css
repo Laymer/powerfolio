@@ -1142,6 +1142,11 @@ a.meta-item:hover { color: var(--text); }
   .positioning-card { padding: 28px 22px; }
 }
 
+/* Keep the portrait glow within the page on narrow phones. */
+@media (max-width: 340px) {
+  .portrait-glow { inset: -24px; }
+}
+
 /* Print friendly */
 @media print {
   .nav, .footer, .scroll-indicator, .bg-gradient, .hero-cta, .contact-actions { display: none; }
