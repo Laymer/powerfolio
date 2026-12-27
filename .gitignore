@@ -37,8 +37,15 @@ playwright/.auth/
 *.docx
 *.pdf
 !assets/cv/
+# Public CVs only, listed one by one so a targeted CV can never slip in.
 !assets/cv/Igor-Kopestenski-CV-EN.pdf
 !assets/cv/Igor-Kopestenski-CV-FR.pdf
+!assets/cv/Igor-Kopestenski-CV-Java-Full-Stack-EN.pdf
+!assets/cv/Igor-Kopestenski-CV-Java-Full-Stack-FR.pdf
+!assets/cv/Igor-Kopestenski-CV-Test-Automation-EN.pdf
+!assets/cv/Igor-Kopestenski-CV-Test-Automation-FR.pdf
+!assets/cv/Igor-Kopestenski-CV-Backend-EN.pdf
+!assets/cv/Igor-Kopestenski-CV-Backend-FR.pdf
 
 # Windows download metadata
 *:Zone.Identifier
