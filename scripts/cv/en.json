@@ -4,7 +4,7 @@
   ["contact", "Braine-l’Alleud, Belgium · i.kopest@gmail.com"],
   ["contact", "www.ikopest.me · github.com/Laymer · linkedin.com/in/ikopest"],
   ["h1", "Profile"],
-  ["body", "Software engineer combining Java application delivery, nearly five years of software testing and automation at Nokia, and distributed IoT research at UCLouvain. Currently developing Navzeroth, an open-source Rust desktop project. Seeking permanent software engineering work with a security dimension; available immediately for full-time employment."],
+  ["body", "Software engineer with experience in Java development, nearly five years in testing and automation at Nokia, and distributed IoT research at UCLouvain. I develop Koowayy, a 3D power grid simulator, and Navzeroth, an open-source Rust desktop app. Available immediately for a permanent full-time software engineering role involving security."],
   ["h1", "Skills"],
   ["body", "Development: Java, Spring Boot, REST APIs, Angular, TypeScript, SQL, PostgreSQL."],
   ["body", "Automation: Playwright and Cucumber at Centran; in-house Tcl/Python tools at Nokia; regression testing and defect investigation."],
